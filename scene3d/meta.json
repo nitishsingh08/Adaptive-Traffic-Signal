@@ -1,0 +1,106 @@
+{
+ "center": [
+  -19.75,
+  5.75
+ ],
+ "lanes": [
+  2.15,
+  6.45
+ ],
+ "stop": 13.4,
+ "arms": {
+  "North": {
+   "dir": [
+    0,
+    -1
+   ],
+   "length": 130.7
+  },
+  "East": {
+   "dir": [
+    1,
+    0
+   ],
+   "length": 129.6
+  },
+  "South": {
+   "dir": [
+    0,
+    1
+   ],
+   "length": 115.8
+  },
+  "West": {
+   "dir": [
+    -1,
+    0
+   ],
+   "length": 105.0
+  }
+ },
+ "bg": [
+  14,
+  18,
+  23
+ ],
+ "vignette": 0.28,
+ "car_types": [
+  "gt1",
+  "toy_teal",
+  "toy_red",
+  "toy_orange",
+  "toy_mustard",
+  "toy_blue",
+  "toy_silver",
+  "toy_graphite",
+  "toy_white"
+ ],
+ "headings": {
+  "S": [
+   0,
+   1
+  ],
+  "N": [
+   0,
+   -1
+  ],
+  "E": [
+   1,
+   0
+  ],
+  "W": [
+   -1,
+   0
+  ]
+ },
+ "views": [
+  {
+   "id": "v0",
+   "name": "North-West",
+   "az": 225.0
+  },
+  {
+   "id": "v1",
+   "name": "North-East",
+   "az": 315.0
+  },
+  {
+   "id": "v2",
+   "name": "South-East",
+   "az": 45.0
+  },
+  {
+   "id": "v3",
+   "name": "South-West",
+   "az": 135.0
+  }
+ ],
+ "frame": [
+  2240,
+  1400
+ ],
+ "default_window": [
+  1600,
+  1000
+ ]
+}
